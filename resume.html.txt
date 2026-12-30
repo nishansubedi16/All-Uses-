@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nishan Subedi | Resume</title>
+
+<style>
+    :root {
+        --navy: #17324d;
+        --teal: #1d7a78;
+        --text: #263746;
+        --muted: #607080;
+        --light: #eef4f7;
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        background: #e8edf1;
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--text);
+        line-height: 1.5;
+        padding: 30px 15px;
+    }
+
+    .resume {
+        max-width: 850px;
+        margin: auto;
+        background: white;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .header {
+        background: var(--navy);
+        color: white;
+        padding: 35px 40px;
+        border-bottom: 5px solid var(--teal);
+    }
+
+    .header h1 {
+        font-size: 34px;
+        letter-spacing: 1.5px;
+        margin-bottom: 5px;
+    }
+
+    .header h2 {
+        font-size: 15px;
+        font-weight: normal;
+        color: #c9e1e8;
+        margin-bottom: 18px;
+    }
+
+    .contact {
+        font-size: 12px;
+        line-height: 2;
+        color: #f1f5f8;
+        overflow-wrap: anywhere;
+    }
+
+    .content {
+        padding: 25px 40px 35px;
+    }
+
+    section {
+        margin-bottom: 20px;
+    }
+
+    .section-title {
+        color: var(--navy);
+        text-transform: uppercase;
+        font-size: 15px;
+        letter-spacing: 1px;
+        border-bottom: 2px solid var(--teal);
+        padding-bottom: 5px;
+        margin-bottom: 11px;
+    }
+
+    p {
+        font-size: 12.5px;
+    }
+
+    .item {
+        margin-bottom: 12px;
+        break-inside: avoid;
+    }
+
+    .item h3 {
+        font-size: 13px;
+        color: var(--text);
+        margin-bottom: 2px;
+    }
+
+    .meta {
+        font-size: 11px;
+        color: var(--muted);
+        margin-bottom: 4px;
+    }
+
+    ul {
+        padding-left: 19px;
+        font-size: 12px;
+    }
+
+    li {
+        margin-bottom: 3px;
+    }
+
+    .skills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .skill {
+        background: var(--light);
+        padding: 9px 11px;
+        border-left: 3px solid var(--teal);
+        font-size: 12px;
+    }
+
+    .skill strong {
+        display: block;
+        color: var(--navy);
+        margin-bottom: 2px;
+    }
+
+    .education-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .grade {
+        color: var(--teal);
+        font-size: 12px;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+
+    .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 7px;
+    }
+
+    .tag {
+        background: var(--light);
+        padding: 4px 9px;
+        border-radius: 4px;
+        font-size: 11px;
+    }
+
+    .footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #dce4e9;
+    }
+
+    .download {
+        display: block;
+        margin: 0 auto 20px;
+        padding: 12px 22px;
+        background: var(--teal);
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    .download:hover {
+        background: var(--navy);
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 10px 5px;
+        }
+
+        .header {
+            padding: 25px 22px;
+        }
+
+        .header h1 {
+            font-size: 27px;
+        }
+
+        .content {
+            padding: 22px;
+        }
+
+        .skills {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @page {
+        size: A4;
+        margin: 10mm;
+    }
+
+    @media print {
+        body {
+            background: white;
+            padding: 0;
+            print-color-adjust: exact;
+            -webkit-print-color-adjust: exact;
+        }
+
+        .resume {
+            max-width: none;
+            box-shadow: none;
+        }
+
+        .download {
+            display: none;
+        }
+
+        .header {
+            padding: 25px 30px;
+        }
+
+        .content {
+            padding: 20px 30px;
+        }
+
+        section {
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<button class="download" onclick="window.print()">
+    Download / Save as PDF
+</button>
+
+<main class="resume">
+
+    <header class="header">
+        <h1>NISHAN SUBEDI</h1>
+        <h2>Computer Engineering Student | Technology &amp; AI Enthusiast</h2>
+
+        <div class="contact">
+            Kathmandu, Nepal<br>
+            Email: <span>[Your Email]</span> |
+            Phone: <span>[Your Phone]</span><br>
+            LinkedIn: <span>[Your LinkedIn URL]</span> |
+            GitHub: <span>[Your GitHub URL]</span>
+        </div>
+    </header>
+
+    <div class="content">
+
+        <section>
+            <h2 class="section-title">Professional Summary</h2>
+            <p>
+                Motivated second-year Computer Engineering student at Nepal
+                College of Information Technology (NCIT), Pokhara University.
+                Interested in software development, artificial intelligence,
+                cybersecurity, and emerging technologies. Familiar with
+                programming fundamentals, data structures, databases, and
+                networking. A quick learner with experience in academic
+                projects, digital content management, tutoring, and youth
+                technology activities. Seeking opportunities to gain practical
+                experience and contribute to real-world projects.
+            </p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Education</h2>
+
+            <div class="item">
+                <div class="education-row">
+                    <h3>Bachelor of Computer Engineering</h3>
+                    <span class="grade">In Progress</span>
+                </div>
+                <p class="meta">
+                    Nepal College of Information Technology (NCIT),
+                    Pokhara University | Kathmandu, Nepal
+                </p>
+                <p>Second Year · Third Semester</p>
+                <p class="meta">2025 – Present (verify dates)</p>
+            </div>
+
+            <div class="item">
+                <div class="education-row">
+                    <h3>+2 Science</h3>
+                    <span class="grade">77.25%</span>
+                </div>
+                <p class="meta">Nobel Academy, Kathmandu, Nepal</p>
+            </div>
+
+            <div class="item">
+                <div class="education-row">
+                    <h3>Secondary Education Examination (SEE)</h3>
+                    <span class="grade">92.5%</span>
+                </div>
+                <p class="meta">
+                    Cosmic International Academy, Kathmandu, Nepal
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Technical Skills</h2>
+
+            <div class="skills">
+                <div class="skill">
+                    <strong>Programming</strong>
+                    C++, Python
+                </div>
+
+                <div class="skill">
+                    <strong>Computer Science</strong>
+                    Data Structures, OOP, DBMS
+                </div>
+
+                <div class="skill">
+                    <strong>Tools &amp; Technologies</strong>
+                    Git, GitHub, Basic Networking
+                </div>
+
+                <div class="skill">
+                    <strong>AI &amp; Creative Tools</strong>
+                    Prompt Engineering, AI Fundamentals, Photoshop
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Projects</h2>
+
+            <div class="item">
+                <h3>Radar System</h3>
+                <ul>
+                    <li>
+                        Worked on an academic radar-system project involving
+                        sensor and detection concepts.
+                    </li>
+                    <li>
+                        Explored hardware and software integration.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <h3>Calculator Application</h3>
+                <ul>
+                    <li>
+                        Developed a calculator project for basic arithmetic
+                        operations.
+                    </li>
+                    <li>
+                        Applied programming logic and input handling.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <h3>Database Management System</h3>
+                <ul>
+                    <li>
+                        Worked on an academic database project using
+                        fundamental data organization and management concepts.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Experience</h2>
+
+            <div class="item">
+                <h3>Digital Content &amp; Social Media Management</h3>
+                <p class="meta">Urban TV</p>
+                <ul>
+                    <li>
+                        Managed and organized Facebook page content.
+                    </li>
+                    <li>
+                        Supported content publishing and audience engagement.
+                    </li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <h3>Part-Time Tutor</h3>
+                <ul>
+                    <li>
+                        Helped students understand academic concepts through
+                        clear explanations.
+                    </li>
+                    <li>
+                        Developed communication and mentoring skills.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Leadership &amp; Activities</h2>
+
+            <div class="item">
+                <h3>Kathmandu Youth Club — Aspiring Youth</h3>
+                <p class="meta">Member</p>
+                <p>
+                    Participate in youth-focused initiatives related to
+                    digital marketing, AI programs, technology, and simulation
+                    learning.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Certifications</h2>
+            <div class="tags">
+                <span class="tag">Photoshop</span>
+                <span class="tag">Prompt Engineering</span>
+                <span class="tag">GitHub</span>
+                <span class="tag">Networking</span>
+            </div>
+            <p class="meta" style="margin-top: 7px;">
+                Add the issuing organizations and exact certificate titles.
+            </p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Languages &amp; Interests</h2>
+            <p>
+                <strong>Languages:</strong> Nepali, English, Hindi
+            </p>
+            <p style="margin-top: 5px;">
+                <strong>Interests:</strong> Artificial Intelligence,
+                Software Development, Cybersecurity, Digital Media,
+                Filmmaking, Aviation Technology
+            </p>
+        </section>
+
+        <div class="footer">
+            NISHAN SUBEDI · PROFESSIONAL RESUME
+        </div>
+
+    </div>
+</main>
+
+</body>
+</html>
